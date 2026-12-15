@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>File Index – Horus Boutique Hotels PMS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f6f4ef;--panel:#fff;--ink:#23262b;--mute:#6b7079;--line:#e4dfd3;--gold:#b8923a}
+@media (prefers-color-scheme:dark){:root{--bg:#17191c;--panel:#22252a;--ink:#eee9dd;--mute:#9aa0a8;--line:#363a41;--gold:#d2ad5a}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px}
+h1{font:600 26px Georgia,serif;color:var(--gold);letter-spacing:.08em;margin:0}
+p{color:var(--mute)}.w{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:10px;min-width:560px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;color:var(--mute)}code{color:var(--gold);font-weight:600}
+</style></head><body><main>
+<h1>HORUS BOUTIQUE HOTELS</h1>
+<p>Property Management System · File index</p>
+<div class="w"><table>
+<tr><th>File</th><th>Purpose</th></tr>
+<tr><td><code>server.js</code></td><td>Backend: database tables, login and sessions, permission checks, all actions (check-in/out, payments, rooms, users), append-only audit log, and the Room Price document</td></tr>
+<tr><td><code>public/index.html</code></td><td>The application interface: dashboard, check-in list, check-out, rooms, guests, payments, Room Price, transaction history, users</td></tr>
+<tr><td><code>public/api.js</code></td><td>Connects the interface to the server</td></tr>
+<tr><td><code>package.json</code></td><td>Dependencies (express) and the <code>npm start</code> command</td></tr>
+<tr><td><code>package-lock.json</code></td><td>Locked dependency versions</td></tr>
+<tr><td><code>.env.example</code></td><td>Settings: port, first-run admin password, check-out time, database file, production mode</td></tr>
+<tr><td><code>.gitignore</code></td><td>Keeps node_modules, the database and .env out of git</td></tr>
+<tr><td><code>README.md</code></td><td>Setup, what the server enforces, deploy and backup notes</td></tr>
+<tr><td><code>FILE_INDEX.md</code></td><td>Plain-text version of this index</td></tr>
+<tr><td><code>Index.html</code></td><td>This page</td></tr>
+</table></div>
+<p><code>horus.db</code> is created next to <code>server.js</code> on first start. It holds all hotel data, so back it up.</p>
+</main></body></html>
